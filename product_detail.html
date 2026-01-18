@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Basic Project</title>
+    <!-- Bootstrap (use utilities & grid to minimize manual CSS) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <main>
+        <div class="container-fluid">
+            <div class="">
+                <a href="index.html">Home</a>
+                <a href="list.html">List</a>
+                <a href="product_detail.html">Product Detail</a>
+                <a href="cart.html">Cart</a>
+                <a href="checkout.html">Checkout</a>
+                <a href="login.html">Login</a>
+                <a href="signup.html">Register</a>
+            </div>
+
+            <section class="py-5 d-flex align-items-center">
+                <div class="container-fluid px-md-5">
+                    <div class="row g-4 align-items-stretch">
+
+                        <div class="col-12 col-lg-6">
+                            <div
+                                class="giant-green-box rounded-4 h-100 shadow-sm d-flex align-items-center justify-content-center">
+                                <span class="text-success opacity-50 fw-bold">PRODUCT IMAGE AREA</span>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-lg-6">
+                            <div
+                                class="product-info-card border rounded-4 bg-white shadow-sm p-4 h-100 d-flex flex-column">
+
+                                <div class="row g-4 flex-grow-1">
+                                    <div
+                                        class="col-12 col-md-5 border-end-md d-flex flex-column justify-content-between">
+                                        <div>
+                                            <div class="d-flex align-items-center gap-2 mb-1">
+                                                <h1 class="display-5 fw-bold m-0">₹449</h1>
+                                                <span class="text-muted text-decoration-line-through fs-5">₹499</span>
+                                            </div>
+                                            <div class="">
+                                                <span
+                                                    class="badge rounded-pill custom-save-badge mt-1 mb-4 py-2 px-3">Save
+                                                    ₹50</span>
+                                            </div>
+                                            <div class="d-flex align-items-center gap-2 text-secondary mb-4">
+                                                <i class="bi bi-star-fill text-warning"></i>
+                                                <span class="fw-bold text-dark">4.6</span>
+                                                <span class="opacity-75">| 784 verified reviews</span>
+                                            </div>
+                                        </div>
+
+                                        <div class="delivery-info-box p-3 rounded-3 bg-light border-0 mt-auto">
+                                            <div class="d-flex align-items-center gap-2 mb-2">
+                                                <i class="bi bi-truck fs-5"></i>
+                                                <span class="fw-semibold">Free Delivery</span>
+                                            </div>
+                                            <div class="d-flex align-items-center gap-2 text-success small">
+                                                <i class="bi bi-check-circle-fill"></i>
+                                                <span class="fw-medium">In Stock - Ready to ship</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-12 col-md-7 d-flex flex-column justify-content-between">
+                                        <div class="row g-3 mb-4">
+                                            <div class="col-6">
+                                                <div class="feature-item"><i
+                                                        class="bi bi-patch-check text-primary"></i><span>100%
+                                                        Natural</span></div>
+                                            </div>
+                                            <div class="col-6">
+                                                <div class="feature-item"><i
+                                                        class="bi bi-droplet text-primary"></i><span>Derm Tested</span>
+                                                </div>
+                                            </div>
+                                            <div class="col-6">
+                                                <div class="feature-item"><i
+                                                        class="bi bi-lightning-charge text-primary"></i><span>Fast
+                                                        Results</span></div>
+                                            </div>
+                                            <div class="col-6">
+                                                <div class="feature-item"><i
+                                                        class="bi bi-shield-lock text-primary"></i><span>Chemical
+                                                        Free</span></div>
+                                            </div>
+                                        </div>
+
+                                        <div class="product-short-desc mb-4">
+                                            <h6 class="fw-bold text-uppercase small text-muted mb-2">Why you'll love it
+                                            </h6>
+                                            <p class="small text-secondary mb-0">Crafted with premium botanicals, this
+                                                formula targets deep-seated impurities while maintaining your skin's
+                                                natural pH balance. Perfect for daily use across all skin types.</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="action-footer pt-4 border-top mt-4">
+                                    <div class="d-flex align-items-center justify-content-between flex-wrap gap-3">
+                                        <div class="d-flex align-items-center gap-3">
+                                            <div class="input-group quantity-selector">
+                                                <button class="btn btn-outline-secondary btn-sm">-</button>
+                                                <input type="text"
+                                                    class="form-control form-control-sm text-center fw-bold" value="1">
+                                                <button class="btn btn-outline-secondary btn-sm">+</button>
+                                            </div>
+                                            <label class="text-muted small">Quantity</label>
+                                        </div>
+
+                                        <div class="d-flex gap-2 flex-grow-1 justify-content-md-end">
+                                            <button
+                                                class="btn btn-outline-dark rounded-pill px-4 fw-bold custom-btn">Subscribe
+                                                & Save 10%</button>
+                                            <button class="btn btn-dark rounded-pill px-4 fw-bold custom-btn">Add to
+                                                Cart</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <div class="container-fluid px-md-5 py-4">
+                    <div class="row justify-content-center">
+                        <div class="col-12 col-lg-8">
+
+                            <div class="accordion accordion-flush product-accordion" id="infoAccordion">
+
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button"
+                                            data-bs-toggle="collapse" data-bs-target="#benefits">
+                                            Benefits
+                                        </button>
+                                    </h2>
+                                    <div id="benefits" class="accordion-collapse collapse"
+                                        data-bs-parent="#infoAccordion">
+                                        <div class="accordion-body text-muted">Details about product benefits.</div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button"
+                                            data-bs-toggle="collapse" data-bs-target="#faq">
+                                            Frequently Asked Questions
+                                        </button>
+                                    </h2>
+                                    <div id="faq" class="accordion-collapse collapse" data-bs-parent="#infoAccordion">
+                                        <div class="accordion-body text-muted">Common questions and answers.</div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button"
+                                            data-bs-toggle="collapse" data-bs-target="#ingredients">
+                                            Ingredients
+                                        </button>
+                                    </h2>
+                                    <div id="ingredients" class="accordion-collapse collapse"
+                                        data-bs-parent="#infoAccordion">
+                                        <div class="accordion-body text-muted">List of natural ingredients used.</div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button"
+                                            data-bs-toggle="collapse" data-bs-target="#usage">
+                                            How to use
+                                        </button>
+                                    </h2>
+                                    <div id="usage" class="accordion-collapse collapse" data-bs-parent="#infoAccordion">
+                                        <div class="accordion-body text-muted">Step-by-step application instructions.
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="accordion-item border-bottom">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button"
+                                            data-bs-toggle="collapse" data-bs-target="#shipping">
+                                            Shipping & returns
+                                        </button>
+                                    </h2>
+                                    <div id="shipping" class="accordion-collapse collapse"
+                                        data-bs-parent="#infoAccordion">
+                                        <div class="accordion-body text-muted">Information about delivery timelines and
+                                            return policy.</div>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <div class="row g-3 mt-4 text-center text-md-start">
+                                <div class="col-12 col-md-4">
+                                    <div
+                                        class="d-flex align-items-center justify-content-center justify-content-md-start gap-2 text-secondary">
+                                        <i class="bi bi-shield-check fs-5"></i>
+                                        <span class="small fw-semibold">10k+ Reviews</span>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-4">
+                                    <div
+                                        class="d-flex align-items-center justify-content-center justify-content-md-start gap-2 text-secondary">
+                                        <i class="bi bi-lock fs-5"></i>
+                                        <span class="small fw-semibold">Secure Payments</span>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-4">
+                                    <div
+                                        class="d-flex align-items-center justify-content-center justify-content-md-start gap-2 text-secondary">
+                                        <i class="bi bi-truck fs-5"></i>
+                                        <span class="small fw-semibold">Fast Delivery</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <div class="container-fluid px-md-5 py-5">
+
+                    <div class="row mb-5">
+                        <div class="col-12 text-center">
+                            <h2 class="fw-bold">The words of Satisfaction</h2>
+                        </div>
+                    </div>
+
+                    <div class="row gap-5 justify-content-center mb-5">
+
+                        <div class="col-12 col-md-3">
+                            <div class="ratio ratio-9x16 testimonial-box shadow-sm">
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-3">
+                            <div class="ratio ratio-9x16 testimonial-box shadow-sm">
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-3">
+                            <div class="ratio ratio-9x16 testimonial-box shadow-sm">
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="row justify-content-center">
+                        <div class="col-12 col-md-10 col-lg-8 text-center">
+                            <p class="fs-4 lh-sm text-dark">
+                                Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod
+                                tincidunt ut
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="py-4 py-md-5 bg-white">
+                <div class="container">
+                    <div class="row g-4 g-md-5 align-items-start">
+
+                        <div class="col-12 col-md-4">
+                            <h2 class="fw-bold mb-3">Customer reviews</h2>
+
+                            <div class="d-flex align-items-center gap-2 mb-2">
+                                <div class="d-flex text-warning">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+                                <span class="fs-5 fw-semibold">4.1 out of 5</span>
+                            </div>
+                            <p class="text-muted mb-4">969 global ratings</p>
+
+                            <a href="#" class="btn btn-outline-dark rounded-3 fw-semibold w-100 py-2">Write a review</a>
+                        </div>
+
+                        <div class="col-12 col-md-8">
+                            <div class="d-flex flex-column gap-3">
+
+                                <div class="d-flex align-items-center gap-3 rating-row">
+                                    <a href="#" class="text-decoration-none text-dark text-nowrap min-w-50">5 star</a>
+                                    <div class="progress flex-grow-1">
+                                        <div class="progress-bar bg-warning" role="progressbar" style="width: 58%"
+                                            aria-valuenow="58" aria-valuemin="0" aria-valuemax="100"></div>
+                                    </div>
+                                    <span class="text-end fw-medium min-w-40">58%</span>
+                                </div>
+
+                                <div class="d-flex align-items-center gap-3 rating-row">
+                                    <a href="#" class="text-decoration-none text-dark text-nowrap min-w-50">4 star</a>
+                                    <div class="progress flex-grow-1">
+                                        <div class="progress-bar bg-warning" style="width: 18%"></div>
+                                    </div>
+                                    <span class="text-end fw-medium min-w-40">18%</span>
+                                </div>
+
+                                <div class="d-flex align-items-center gap-3 rating-row">
+                                    <a href="#" class="text-decoration-none text-dark text-nowrap min-w-50">3 star</a>
+                                    <div class="progress flex-grow-1">
+                                        <div class="progress-bar bg-warning" style="width: 10%"></div>
+                                    </div>
+                                    <span class="text-end fw-medium min-w-40">10%</span>
+                                </div>
+
+                                <div class="d-flex align-items-center gap-3 rating-row">
+                                    <a href="#" class="text-decoration-none text-dark text-nowrap min-w-50">2 star</a>
+                                    <div class="progress flex-grow-1">
+                                        <div class="progress-bar bg-warning" style="width: 5%"></div>
+                                    </div>
+                                    <span class="text-end fw-medium min-w-40">5%</span>
+                                </div>
+
+                                <div class="d-flex align-items-center gap-3 rating-row">
+                                    <a href="#" class="text-decoration-none text-dark text-nowrap min-w-50">1 star</a>
+                                    <div class="progress flex-grow-1">
+                                        <div class="progress-bar bg-warning" style="width: 8%"></div>
+                                    </div>
+                                    <span class="text-end fw-medium min-w-40">8%</span>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <section class="featured-products mt-2 py-3">
+                <div class="container-fluid">
+                    <div class="buy-together mt-2 mb-2">Buy together Save More</div>
+                    <div class="row g-3">
+                        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                            <div class="product-card">
+                                <div class="product-card-img product-card-combo-img"></div>
+                                <div class="product-card-details">
+                                    <h3 class="product-card-title mt-3">Product Title</h3>
+                                    <h6 class="product-card-review"><i class="bi bi-star"></i> 4.5 997 Reviews</h6>
+                                    <h4 class="product-card-price">₹99.99 <small
+                                            class="product-card-old-price">₹129.99</small></h4>
+                                </div>
+                                <div class="product-card-buttons mt-3 d-flex gap-4 px-1">
+                                    <button type="button" class="btn btn-add-to-cart w-50">Add</button>
+                                    <button type="button" class="btn btn-buy-now w-50">Buy Now</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                            <div class="product-card">
+                                <div class="product-card-img product-card-combo-img"></div>
+                                <div class="product-card-details">
+                                    <h3 class="product-card-title mt-3">Product Title</h3>
+                                    <h6 class="product-card-review"><i class="bi bi-star"></i> 4.5 997 Reviews</h6>
+                                    <h4 class="product-card-price">₹99.99 <small
+                                            class="product-card-old-price">₹129.99</small></h4>
+                                </div>
+                                <div class="product-card-buttons mt-3 d-flex gap-4 px-1">
+                                    <button type="button" class="btn btn-add-to-cart w-50">Add</button>
+                                    <button type="button" class="btn btn-buy-now w-50">Buy Now</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                            <div class="product-card">
+                                <div class="product-card-img product-card-combo-img"></div>
+                                <div class="product-card-details">
+                                    <h3 class="product-card-title mt-3">Product Title</h3>
+                                    <h6 class="product-card-review"><i class="bi bi-star"></i> 4.5 997 Reviews</h6>
+                                    <h4 class="product-card-price">₹99.99 <small
+                                            class="product-card-old-price">₹129.99</small></h4>
+                                </div>
+                                <div class="product-card-buttons mt-3 d-flex gap-4 px-1">
+                                    <button type="button" class="btn btn-add-to-cart w-50">Add</button>
+                                    <button type="button" class="btn btn-buy-now w-50">Buy Now</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                            <div class="product-card">
+                                <div class="product-card-img product-card-combo-img"></div>
+                                <div class="product-card-details">
+                                    <h3 class="product-card-title mt-3">Product Title</h3>
+                                    <h6 class="product-card-review"><i class="bi bi-star"></i> 4.5 997 Reviews</h6>
+                                    <h4 class="product-card-price">₹99.99 <small
+                                            class="product-card-old-price">₹129.99</small></h4>
+                                </div>
+                                <div class="product-card-buttons mt-3 d-flex gap-4 px-1">
+                                    <button type="button" class="btn btn-add-to-cart w-50">Add</button>
+                                    <button type="button" class="btn btn-buy-now w-50">Buy Now</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="video-content-section py-2 mt-3">
+                <div class="container-fluid px-2 px-md-4">
+                    <div class="row g-3">
+                        <div class="col-12">
+
+                            <div class="ratio ratio-16x9 video-wrapper">
+                                <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Product Video"
+                                    allowfullscreen>
+                                </iframe>
+                            </div>
+
+                            <div class="video-description mt-3">
+                                <p class="m-0">
+                                    Dhaara Wellness is a nature-inspired brand dedicated
+                                    to bringing you 100% natural, chemical-free wellness
+                                    solutions rooted in Ayurveda and tradition. Every
+                                    product is carefully crafted using pure herbs, natural
+                                    extracts, and age-old recipes that nurture your body,
+                                    mind, and soul.
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <footer>
+                <div class="container-fluid">
+                    <div class="dhara-family">
+                        Be a part of Dhaara family
+                    </div>
+                    <div class="dhara-family-desc">
+                        Join Our Community
+                    </div>
+                    <div class="socials mt-3">
+                        <div class="socials-fb"><i class="bi bi-facebook"></i></div>
+                        <div class="socials-ig"><i class="bi bi-instagram"></i></div>
+                        <div class="socials-wa"><i class="bi bi-whatsapp"></i></div>
+                    </div>
+                </div>
+                <div class="frequent-qtn mt-5">Frequently Asked Questions</div>
+                <div class="frequent-qtns mt-3 px-5">
+                    <div class="frequent-qtn-item"></div>
+                    <div class="frequent-qtn-item"></div>
+                    <div class="frequent-qtn-item"></div>
+                    <div class="frequent-qtn-item"></div>
+                </div>
+                <div class="footer-end mt-5">
+                    <div class="footer end-top">
+                        <span class="span-head">CONTACT US</span>
+                        <span>Contact Us</span>
+                        <span>Careers</span>
+                    </div>
+                    <div class="footer end-bottom mt-5">
+                        <span class="span-head">LEGAL</span>
+                        <span>Legal Terms</span>
+                        <span>Privacy Policy</span>
+                        <span>Notice about cookie management</span>
+                        <span>California Transperency in Supply Chains Act</span>
+                        <span>FAQ</span>
+                    </div>
+            </footer>
+            <div class="final-in">www.dhaara.in</div>
+        </div>
+    </main>
+
+    <!-- Scripts: Bootstrap bundle (includes popper) + local JS (deferred) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="js/script.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Basic Project</title>
+    <!-- Bootstrap (use utilities & grid to minimize manual CSS) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <main>
+        <div class="">
+            <a href="index.html">Home</a>
+            <a href="list.html">List</a>
+            <a href="product_detail.html">Product Detail</a>
+            <a href="cart.html">Cart</a>
+            <a href="checkout.html">Checkout</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Register</a>
+        </div>
+        <section class="login-section d-flex align-items-center min-vh-100 bg-light">
+
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="login-card p-4 p-md-5 bg-white shadow-sm">
+                            <div class="text-center mb-4">
+                                <h2 class="fw-bold">Welcome Back</h2>
+                                <p class="text-muted small">Please enter your details to login</p>
+                            </div>
+
+                            <form method="post" action="">
+
+                                <div class="mb-3">
+                                    <label class="form-label small fw-bold" for="id_username">Email Address</label>
+                                    <input type="text" name="username" id="id_username"
+                                        class="form-control rounded-pill custom-input" placeholder="name@example.com"
+                                        required>
+                                </div>
+
+                                <div class="mb-4">
+                                    <div class="d-flex justify-content-between">
+                                        <label class="form-label small fw-bold" for="id_password">Password</label>
+                                        <a href="{% url 'auth_password_reset' %}"
+                                            class="text-decoration-none small text-accent">Forgot?</a>
+                                    </div>
+                                    <input type="password" name="password" id="id_password"
+                                        class="form-control rounded-pill custom-input" placeholder="••••••••" required>
+                                </div>
+
+                                <button type="submit" class="btn btn-login w-100 fw-bold mb-3">Login</button>
+
+                                <input type="hidden" name="next" value="{{ next }}" />
+
+                                <div class="text-center">
+                                    <p class="small text-muted mb-3">Or continue with</p>
+                                    <div class="d-flex gap-2">
+                                        <button type="button"
+                                            class="btn btn-outline-secondary w-100 rounded-pill small">Google</button>
+                                        <button type="button"
+                                            class="btn btn-outline-secondary w-100 rounded-pill small">Facebook</button>
+                                    </div>
+                                </div>
+                            </form>
+                            <div class="text-center mt-4">
+                                <p class="small mb-0">Don't have an account?
+                                    <a href="{% url 'registration_register' %}"
+                                        class="fw-bold text-dark text-decoration-none">Sign Up</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Scripts: Bootstrap bundle (includes popper) + local JS (deferred) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="js/script.js" defer></script>
+</body>
+
+</html>

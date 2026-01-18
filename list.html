@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Basic Project</title>
+    <!-- Bootstrap (use utilities & grid to minimize manual CSS) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <main>
+        <section class="mt-5">
+            <div class="">
+                <a href="index.html">Home</a>
+                <a href="list.html">List</a>
+                <a href="product_detail.html">Product Detail</a>
+                <a href="cart.html">Cart</a>
+                <a href="checkout.html">Checkout</a>
+                <a href="login.html">Login</a>
+                <a href="signup.html">Register</a>
+            </div>
+            <!-- Carousel (Bootstrap 5) using viewport-based sizing via .hero-carousel -->
+            <div class="hero-carousel hero-list-carousel">
+                <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="image/main carousel/banner.png" class="d-block w-100" alt="Banner 1">
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+        <section class="featured-products mt-2 py-3">
+            <div class="container-fluid">
+                <div class="buy-together mt-2 mb-2">Combo Head</div>
+                <div class="row g-3">
+                    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                        <div class="product-card">
+                            <div class="product-card-img product-card-combo-img"></div>
+                            <div class="product-card-details">
+                                <h3 class="product-card-title mt-3">Product Title</h3>
+                                <h6 class="product-card-review"><i class="bi bi-star"></i> 4.5 997 Reviews</h6>
+                                <h4 class="product-card-price">₹99.99 <small
+                                        class="product-card-old-price">₹129.99</small></h4>
+                            </div>
+                            <div class="product-card-buttons mt-3 d-flex gap-4 px-1">
+                                <button type="button" class="btn btn-add-to-cart w-50">Add</button>
+                                <button type="button" class="btn btn-buy-now w-50">Buy Now</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                        <div class="product-card">
+                            <div class="product-card-img product-card-combo-img"></div>
+                            <div class="product-card-details">
+                                <h3 class="product-card-title mt-3">Product Title</h3>
+                                <h6 class="product-card-review"><i class="bi bi-star"></i> 4.5 997 Reviews</h6>
+                                <h4 class="product-card-price">₹99.99 <small
+                                        class="product-card-old-price">₹129.99</small></h4>
+                            </div>
+                            <div class="product-card-buttons mt-3 d-flex gap-4 px-1">
+                                <button type="button" class="btn btn-add-to-cart w-50">Add</button>
+                                <button type="button" class="btn btn-buy-now w-50">Buy Now</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                        <div class="product-card">
+                            <div class="product-card-img product-card-combo-img"></div>
+                            <div class="product-card-details">
+                                <h3 class="product-card-title mt-3">Product Title</h3>
+                                <h6 class="product-card-review"><i class="bi bi-star"></i> 4.5 997 Reviews</h6>
+                                <h4 class="product-card-price">₹99.99 <small
+                                        class="product-card-old-price">₹129.99</small></h4>
+                            </div>
+                            <div class="product-card-buttons mt-3 d-flex gap-4 px-1">
+                                <button type="button" class="btn btn-add-to-cart w-50">Add</button>
+                                <button type="button" class="btn btn-buy-now w-50">Buy Now</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                        <div class="product-card">
+                            <div class="product-card-img product-card-combo-img"></div>
+                            <div class="product-card-details">
+                                <h3 class="product-card-title mt-3">Product Title</h3>
+                                <h6 class="product-card-review"><i class="bi bi-star"></i> 4.5 997 Reviews</h6>
+                                <h4 class="product-card-price">₹99.99 <small
+                                        class="product-card-old-price">₹129.99</small></h4>
+                            </div>
+                            <div class="product-card-buttons mt-3 d-flex gap-4 px-1">
+                                <button type="button" class="btn btn-add-to-cart w-50">Add</button>
+                                <button type="button" class="btn btn-buy-now w-50">Buy Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="secondary-banner mt-4 py-3">
+            <div class="container-fluid" id="autoSlider">
+                <div class="hot-slider-card"></div>
+                <div class="hot-slider-card"></div>
+                <div class="hot-slider-card"></div>
+            </div>
+        </section>
+
+        <!-- Featured products: product card layout with image, details and CTA buttons -->
+        <section class="featured-products mt-2 py-3">
+            <div class="container-fluid">
+                <div class="buy-together mt-2 mb-2">Featured Products</div>
+                <div class="row g-3">
+                    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                        <div class="product-card">
+                            <div class="product-card-img"></div>
+                            <div class="product-card-details">
+                                <h3 class="product-card-title mt-3">Product Title</h3>
+                                <h6 class="product-card-review"><i class="bi bi-star"></i> 4.5 997 Reviews</h6>
+                                <h4 class="product-card-price">₹99.99 <small
+                                        class="product-card-old-price">₹129.99</small></h4>
+                            </div>
+                            <div class="product-card-buttons mt-3 d-flex gap-4 px-1">
+                                <button type="button" class="btn btn-add-to-cart w-50">Add</button>
+                                <button type="button" class="btn btn-buy-now w-50">Buy Now</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                        <div class="product-card">
+                            <div class="product-card-img"></div>
+                            <div class="product-card-details">
+                                <h3 class="product-card-title mt-3">Product Title</h3>
+                                <h6 class="product-card-review"><i class="bi bi-star"></i> 4.5 997 Reviews</h6>
+                                <h4 class="product-card-price">₹99.99 <small
+                                        class="product-card-old-price">₹129.99</small></h4>
+                            </div>
+                            <div class="product-card-buttons mt-3 d-flex gap-4 px-1">
+                                <button type="button" class="btn btn-add-to-cart w-50">Add</button>
+                                <button type="button" class="btn btn-buy-now w-50">Buy Now</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                        <div class="product-card">
+                            <div class="product-card-img"></div>
+                            <div class="product-card-details">
+                                <h3 class="product-card-title mt-3">Product Title</h3>
+                                <h6 class="product-card-review"><i class="bi bi-star"></i> 4.5 997 Reviews</h6>
+                                <h4 class="product-card-price">₹99.99 <small
+                                        class="product-card-old-price">₹129.99</small></h4>
+                            </div>
+                            <div class="product-card-buttons mt-3 d-flex gap-4 px-1">
+                                <button type="button" class="btn btn-add-to-cart w-50">Add</button>
+                                <button type="button" class="btn btn-buy-now w-50">Buy Now</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                        <div class="product-card">
+                            <div class="product-card-img"></div>
+                            <div class="product-card-details">
+                                <h3 class="product-card-title mt-3">Product Title</h3>
+                                <h6 class="product-card-review"><i class="bi bi-star"></i> 4.5 997 Reviews</h6>
+                                <h4 class="product-card-price">₹99.99 <small
+                                        class="product-card-old-price">₹129.99</small></h4>
+                            </div>
+                            <div class="product-card-buttons mt-3 d-flex gap-4 px-1">
+                                <button type="button" class="btn btn-add-to-cart w-50">Add</button>
+                                <button type="button" class="btn btn-buy-now w-50">Buy Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="video-content-section py-2 mt-3">
+            <div class="container-fluid px-2 px-md-4">
+                <div class="row g-3">
+                    <div class="col-12">
+
+                        <div class="ratio ratio-16x9 video-wrapper">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Product Video"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+
+                        <div class="video-description mt-3">
+                            <p class="m-0">
+                                Dhaara Wellness is a nature-inspired brand dedicated
+                                to bringing you 100% natural, chemical-free wellness
+                                solutions rooted in Ayurveda and tradition. Every
+                                product is carefully crafted using pure herbs, natural
+                                extracts, and age-old recipes that nurture your body,
+                                mind, and soul.
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer>
+            <div class="container-fluid">
+                <div class="dhara-family">
+                    Be a part of Dhaara family
+                </div>
+                <div class="dhara-family-desc">
+                    Join Our Community
+                </div>
+                <div class="socials mt-3">
+                    <div class="socials-fb"><i class="bi bi-facebook"></i></div>
+                    <div class="socials-ig"><i class="bi bi-instagram"></i></div>
+                    <div class="socials-wa"><i class="bi bi-whatsapp"></i></div>
+                </div>
+            </div>
+            <div class="footer-end mt-5">
+                <div class="footer end-top">
+                    <span class="span-head">CONTACT US</span>
+                    <span>Contact Us</span>
+                    <span>Careers</span>
+                </div>
+                <div class="footer end-bottom mt-5">
+                    <span class="span-head">LEGAL</span>
+                    <span>Legal Terms</span>
+                    <span>Privacy Policy</span>
+                    <span>Notice about cookie management</span>
+                    <span>California Transperency in Supply Chains Act</span>
+                    <span>FAQ</span>
+                </div>
+        </footer>
+        <div class="final-in">www.dhaara.in</div>
+        </div>
+    </main>
+
+    <!-- Scripts: Bootstrap bundle (includes popper) + local JS (deferred) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="js/script.js" defer></script>
+</body>
+
+</html>

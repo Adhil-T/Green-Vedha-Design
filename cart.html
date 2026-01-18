@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Basic Project</title>
+    <!-- Bootstrap (use utilities & grid to minimize manual CSS) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <main class="bg-light min-vh-100 py-5">
+        <div class="">
+            <a href="index.html">Home</a>
+            <a href="list.html">List</a>
+            <a href="product_detail.html">Product Detail</a>
+            <a href="cart.html">Cart</a>
+            <a href="checkout.html">Checkout</a>
+            <a href="login.html">Login</a>
+            <a href="signup.html">Register</a>
+        </div>
+        <div class="container">
+            <h2 class="fw-bold mb-4">Your Shopping Cart</h2>
+
+            <div class="row g-4">
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow-sm p-3 p-md-4" style="border-radius: 22px;">
+                        <div class="row align-items-center mb-4 pb-4 border-bottom g-3">
+                            <div class="col-4 col-md-2">
+                                <div class="product-card-img rounded-3"
+                                    style="background-image: url('{% static 'img/product1.jpg' %}'); aspect-ratio: 1/1;">
+                                </div>
+                            </div>
+                            <div class="col-8 col-md-5">
+                                <h5 class="fw-bold mb-1">Dhara Ayurvedic Oil</h5>
+                                <p class="text-muted small mb-0">Category: Wellness</p>
+                                <h6 class="mt-2 fw-bold text-dark">₹499.00</h6>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="input-group quantity-selector mx-auto mx-md-0">
+                                    <button class="btn btn-outline-secondary rounded-pill-start px-3"
+                                        type="button">-</button>
+                                    <input type="text" class="form-control text-center border-secondary-subtle"
+                                        value="1" readonly>
+                                    <button class="btn btn-outline-secondary rounded-pill-end px-3"
+                                        type="button">+</button>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-2 text-end">
+                                <button class="btn btn-link text-danger p-0"><i class="bi bi-trash3 fs-5"></i></button>
+                            </div>
+                        </div>
+
+                        <div class="row align-items-center g-3">
+                            <div class="col-4 col-md-2">
+                                <div class="product-card-img rounded-3"
+                                    style="background-image: url('{% static 'img/product2.jpg' %}'); aspect-ratio: 1/1;">
+                                </div>
+                            </div>
+                            <div class="col-8 col-md-5">
+                                <h5 class="fw-bold mb-1">Herbal Face Pack</h5>
+                                <p class="text-muted small mb-0">Category: Skincare</p>
+                                <h6 class="mt-2 fw-bold text-dark">₹299.00</h6>
+                            </div>
+                            <div class="col-6 col-md-3">
+                                <div class="input-group quantity-selector mx-auto mx-md-0">
+                                    <button class="btn btn-outline-secondary rounded-pill-start px-3"
+                                        type="button">-</button>
+                                    <input type="text" class="form-control text-center border-secondary-subtle"
+                                        value="1" readonly>
+                                    <button class="btn btn-outline-secondary rounded-pill-end px-3"
+                                        type="button">+</button>
+                                </div>
+                            </div>
+                            <div class="col-6 col-md-2 text-end">
+                                <button class="btn btn-link text-danger p-0"><i class="bi bi-trash3 fs-5"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm p-4 sticky-top" style="border-radius: 22px; top: 20px;">
+                        <h5 class="fw-bold mb-4">Order Summary</h5>
+                        <div class="d-flex justify-content-between mb-2">
+                            <span class="text-muted">Subtotal</span>
+                            <span class="fw-bold">₹798.00</span>
+                        </div>
+                        <div class="d-flex justify-content-between mb-2">
+                            <span class="text-muted">Shipping</span>
+                            <span class="text-success fw-bold">FREE</span>
+                        </div>
+                        <hr>
+                        <div class="d-flex justify-content-between mb-4">
+                            <h5 class="fw-bold">Total</h5>
+                            <h5 class="fw-bold text-dark">₹798.00</h5>
+                        </div>
+
+                        <button class="btn btn-login w-100 fw-bold py-3 shadow-sm">Proceed to Checkout</button>
+
+                        <div class="text-center mt-3">
+                            <a href="/" class="text-decoration-none small text-accent fw-bold"><i
+                                    class="bi bi-arrow-left me-1"></i> Continue Shopping</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Scripts: Bootstrap bundle (includes popper) + local JS (deferred) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="js/script.js" defer></script>
+</body>
+
+</html>
